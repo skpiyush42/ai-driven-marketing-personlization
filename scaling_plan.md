@@ -6,3 +6,4 @@ Following points should be considered while scaling up this pipeline
 #### 3. Use Milvus standalone database for production grade workloads. It makes uses of minio service as object store for stores segments & index filesas and etcd service metadata, schema, cluster state as a full fledged vector database
 #### 4. Use graphana for pipeline monitoring.
 #### 5. As data grows in size we can store the vector embeddings in a seperate collection for each embedding model in milvus 
+#### 6. We need to use terraform setting up the infra on gcp cloud
